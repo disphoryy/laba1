@@ -1,0 +1,116 @@
+
+body {
+    padding: 0;
+    margin: 0;
+    background: #f2f6e9;
+}
+
+.header {
+    background-image: url('images/header.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    min-height: 100%;
+    min-width: 100%;
+    left: 0;
+    top: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.description {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.description h1 {
+    color: #6ab446;
+    font-size: 3rem;
+}
+
+.description p {
+    color: #fff;
+    font-size: 1.3rem;
+    line-height: 1.6;
+}
+
+.description button {
+    border: 1px solid #6ab446;
+    background: #6ab446;
+    color: #fff;
+    border-radius: 0;
+    margin-top: 20px;
+}
+
+.description button:hover {
+    background: #fff;
+    color: #000;
+    border: 1px solid #fff;
+}
+
+.features {
+    margin: 2em auto;
+    padding: 1em;
+}
+
+.feature-title {
+    color: #333;
+    font-size: 3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.portfolio-card {
+    margin-bottom: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-8px);
+}
+
+.portfolio-card img {
+    max-height: 300px;
+    object-fit: cover;
+}
+
+.badge {
+    margin-right: 6px;
+    padding: 6px 10px;
+    font-size: 0.8rem;
+}
+
+#contact {
+    padding-bottom: 80px;
+}
+
+#contact .form-control {
+    border-radius: 0;
+}
+
+#contact button {
+    margin-top: 15px;
+}
+
+.page-footer {
+    background-color: #222;
+    color: #ccc;
+    padding: 60px 0;
+}
+
+.page-footer h6 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.page-footer p {
+    font-size: 0.95rem;
+}
